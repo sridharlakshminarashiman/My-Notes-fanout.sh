@@ -3,6 +3,7 @@
 <sub>System Design In Depth · <a href="https://fanout.sh/system/archive/requirements-clarification">Open the lesson</a></sub>
 
 - Before we draw, we ask. This step is called Requirements Classification. We'll convert a short sentence into a 'brief'.
-- Start with - 1) People - Ask for end-to-end journey and map the different parties interacting with the system - map the roles
+- Start with - 1) People - Ask for end-to-end journey and map the different parties interacting with the system - map the roles - Customer, Contributor, Stakeholder
 - Look for questions like - Who can create a ticket? Who can open the link (whether it is no sing-in)? Who can switch off the service? Is the result permament?
 - Also write, what is not included deliberately.
+-
