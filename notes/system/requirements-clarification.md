@@ -4,4 +4,4 @@
 
 - Before we draw, we ask. This step is called Requirements Classification. We'll convert a short sentence into a 'brief'.
 - Start with - 1) People - Ask for end-to-end journey and map the different parties interacting with the system - map the roles
--
+- Look for questions like - Who can create a ticket? Who can open the link (whether it is no sing-in)? Who can
