@@ -13,8 +13,8 @@
 - The brief had the following - 
 
 1. One sentence given
-2. Who are going to use the system? 
-3. What must always stay true?
+2. **Who** are going to use the system? 
+3. What must always stay true? --&gt; **Invariants** (Ask what must remain true.)
 4. How old the refresh / cache should be? 
 5. Now and Later
 6. How much
