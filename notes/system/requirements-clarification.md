@@ -17,5 +17,18 @@
 3. What must always stay true? --&gt; **Invariants** (Ask what must remain true.) --&gt; Also identify the authoritative data.
 4. How old the refresh / cache should be? --&gt; **Freshness** needs its own question (for caching).
 5. Now and Later: **Separate work that must finish now from work that can wait**
-6. How much
+6. How much? **Put numbers and boundaries in the brief**
+
+   Keep these questions nearby when the conversation moves beyond the ordinary request:
+   
+   | **Area**    | **Question to settle**                                                       |
+   | :----------- | :---------------------------------------------------------------------------- |
+   | Scale       | How many reads and writes arrive, how bursty are they, and in which regions? |
+   | Retention   | How long must records remain, and what growth should we plan for?            |
+   | Reliability | Which operations may degrade, and how quickly must service and data recover? |
+   | Privacy     | Who can read each record, and which sensitive fields are actually needed?    |
+   | Scope       | Which workflows are required now, and which are explicitly deferred?         |
+   
+
+   <br>
 7. Break and see if the brief had the answers
