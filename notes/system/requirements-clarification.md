@@ -14,8 +14,8 @@
 
 1. One sentence given
 2. **Who** are going to use the system? 
-3. What must always stay true? --&gt; **Invariants** (Ask what must remain true.)
-4. How old the refresh / cache should be? 
+3. What must always stay true? --&gt; **Invariants** (Ask what must remain true.) --&gt; Also identify the authoritative data.
+4. How old the refresh / cache should be? --&gt; Freshness needs its own question (for caching).
 5. Now and Later
 6. How much
 7. Break and see if the brief had the answers
