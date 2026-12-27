@@ -9,4 +9,4 @@
 - **All these are our 'Guesses'. It only becomes a requirement, if the person who owns the products says 'Yes'.** SO CLEARLY READ OUT THE ASSUMPTIONS, GUESSES, CONTRAINTS, ADN MENTAL MODEL WITH THE USER.
 - Then ask, 'What must never go wrong?' This will help us to get the invariants (always true the whole time) - Example - for a URL shortener, it would be - one code, one link, the link keeps working for at least 5 years.
 - size and speed - for later lesson
-- How do we decide whether a brief is good enough?
+- How do we decide whether a brief is good enough? Here is the test - Break one part and see if the brief says what should happen
