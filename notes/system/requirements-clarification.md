@@ -16,4 +16,6 @@
 2. Who are going to use the system? 
 3. What must always stay true?
 4. How old the refresh / cache should be? 
-5.
+5. Now and Later
+6. How much
+7. Break and see if the brief had the answers
