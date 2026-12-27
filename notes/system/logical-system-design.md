@@ -2,4 +2,6 @@
 
 <sub>System Design In Depth · <a href="https://fanout.sh/system/archive/logical-system-design">Open the lesson</a></sub>
 
-- Once a copy of your code is created (ex- your web page code is copied to mobile application code). When a code piece is updated (scam check), we forget to update the copied code for the mobile application. --&gt; **We need to create a code so that there is no second copy. Finding this arrangement is called 'Logical System Design': which part of the code does which work**
+- Once a copy of your code is created (ex- your web page code is copied to mobile application code). When a code piece is updated (scam check), we forget to update the copied code for the mobile application. --&gt; **We need to create a code so that there is no second copy. Finding this arrangement is called 'Logical System Design': which part of the code does which work (but not which machine? - that's for later).** 
+- **Three questions get you to Logical System Design:** 
+-
