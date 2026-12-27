@@ -10,3 +10,7 @@
 - Then ask, 'What must never go wrong?' This will help us to get the invariants (always true the whole time) - Example - for a URL shortener, it would be - one code, one link, the link keeps working for at least 5 years.
 - size and speed - for later lesson
 - How do we decide whether a brief is good enough? Here is the test - Break one part and see if the brief says what should happen
+- The brief had the following - 
+
+1. One sentence given
+2. Who are going to use the system
