@@ -30,5 +30,5 @@
    | Scope       | Which workflows are required now, and which are explicitly deferred?         |
    
 
-   <br>
+   
 7. Break and see if the brief had the answers
