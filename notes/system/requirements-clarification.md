@@ -13,4 +13,7 @@
 - The brief had the following - 
 
 1. One sentence given
-2. Who are going to use the system
+2. Who are going to use the system? 
+3. What must always stay true?
+4. How old the refresh / cache should be? 
+5.
