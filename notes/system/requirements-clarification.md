@@ -6,5 +6,6 @@
 - Start with - 1) People - Ask for end-to-end journey and map the different parties interacting with the system - map the roles - Customer, Contributor, Stakeholder
 - Look for questions like - Who can create a ticket? Who can open the link (whether it is no sing-in)? Who can switch off the service? Is the result permament?
 - Also write, what is not included deliberately.
-- All these are our 'Guesses'. It only becomes a requirement, if the person who owns the products says 'Yes'. SO CLEARLY READ OUT THE ASSUMPTIONS, GUESSES, CONTRAINTS, ADN MENTAL MODEL WITH THE USER.
+- **All these are our 'Guesses'. It only becomes a requirement, if the person who owns the products says 'Yes'.** SO CLEARLY READ OUT THE ASSUMPTIONS, GUESSES, CONTRAINTS, ADN MENTAL MODEL WITH THE USER.
 - Then ask, 'What must never go wrong?' This will help us to get the invariants (always true) - Example - for a URL shortener, it would be - one code, one link, the link keeps working for at least 5 years.
+-
