@@ -13,7 +13,7 @@ example - some one says it is fast and others says it is slow -&gt; what **fast*
   - should it work 100 percent of the time? - Every step closer to it, costs more. ---&gt; We can't measure in terms of time, because 99.9% time success in terms of time would mean 0.1% in day and night similar; but in days we'll have larger traffic and we would lose more customers. Hence we go for 'opens' (not time based metric): **it should work all day, in every 30 days, at least 999 in 1000 to get the right answer.**
 
 - it should **never lose a link:**
-  - if our server is down, the link that doesn't open now will open later, but if the l
+  - if our server is down, the link that doesn't open now will open later, but if the link is lost, it can't remember what is stored.
 
 
 
