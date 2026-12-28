@@ -10,6 +10,4 @@ Us (engineers): Maya gave us the long link, we gave the short link and saved the
 
 **What makes a link reliable?**
 
-3 tests
-
 Availability: means, you can do what you came to do , when you need to.
