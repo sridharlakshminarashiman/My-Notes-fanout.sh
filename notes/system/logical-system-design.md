@@ -6,3 +6,5 @@
 - **Three questions get you to Logical System Design:** 
 
 1. What happens, **step by step**?
+2. What would **make a step change**?
+3.

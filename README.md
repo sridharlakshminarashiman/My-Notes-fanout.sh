@@ -6,7 +6,7 @@
 
 <p align="center">Lesson notes from <a href="https://fanout.sh">Fanout</a>, synced as Markdown.</p>
 
-<p align="center">2 lessons · Updated Dec 27, 2026</p>
+<p align="center">2 lessons · Updated Dec 28, 2026</p>
 
 ### <img src=".fanout/server-2-city.svg" alt="System Design In Depth" width="24" align="absmiddle" /> System Design In Depth
 
