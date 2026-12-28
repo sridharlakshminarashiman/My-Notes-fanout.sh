@@ -22,7 +22,7 @@ So Maya uses our App to create the link. The link and shortened link stays in th
 
 **Durability:** Will a confirmed save survive the failure we care about ?
 
-Test 3: What may the next read observe? **Test 3: What may the next read observe?**
+Test 3: What may the next read observe? 
 
 Now creation succeeds, but the creator immediately follows the short link through a replica that has not received the new mapping. It returns “unknown code.” The data may be durable on the writer, yet the read violates the user's expectation.
 
