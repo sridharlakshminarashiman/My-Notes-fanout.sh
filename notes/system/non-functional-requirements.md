@@ -14,8 +14,8 @@ example - some one says it is fast and others says it is slow -&gt; what **fast*
 
 - it should **never lose a link:**
   - if our server is down, the link that doesn't open now will open later, but if the link is lost, it can't remember what is stored.
-  - Recovery Point Objective: how much you may lose
-  - Recovery
+  - Recovery Point Objective (RPO): how much you may lose. Example - 10 min of new links gone.
+  - Recovery Time Objective (RTO): how long it may take.
 
 
 
