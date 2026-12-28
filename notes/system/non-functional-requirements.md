@@ -12,4 +12,4 @@ example - some one says it is fast and others says it is slow -&gt; what **fast*
 
 Which clock?
 
-Averages vs percentiles (with right answers.
+Averages vs percentiles (with right answers) as wrong answers can speed up the process and will defy the purpose of the service and make the status invisible.
