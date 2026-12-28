@@ -8,7 +8,7 @@ example - some one says it is fast and others says it is slow -&gt; what **fast*
 
 - it should be **fast:** 
 
-  Averages vs percentiles (with right answers) as wrong answers can speed up the process and will defy the purpose of the service and make the status invisible. Which clock? How busy is it? --&gt; **with 10,000 opens a second at least 95 in 100 get the right answer within 1 second measured at our server.**
+  Averages vs percentiles (with right answers) as wrong answers can speed up the process and will defy the purpose of the service and make the status invisible. Which clock? How busy is it? --&gt; **with 10,000 (how busy) opens a second at least 95 in 100 (how many) get the right answer (the right answer) within 1 second (how long) measured at our server.**
 
 - it should **work all day:** 
 - it should **never lose a link**
