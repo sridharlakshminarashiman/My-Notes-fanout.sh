@@ -17,7 +17,7 @@ The link operation depends on an interface it owns (a storage port), and the cal
 
 A strong answer also names the limit: a layer that forwards unchanged arguments buys nothing, so introduce the inversion around a rule or a dependency that actually changes.
 
-### **What is an anti-corruption layer?**
+### **2. What is an anti-corruption layer?**
 
 It is a translation layer between your model and another system's model, so a provider's types, error codes and quirks stop at one place instead of leaking into every route and job. In the lesson's terms it exposes the operation the application needs and maps provider failures into the application's own results, keeping 'unavailable' distinct from 'missing'.
 
