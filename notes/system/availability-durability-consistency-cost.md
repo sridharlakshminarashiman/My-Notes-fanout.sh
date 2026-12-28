@@ -20,4 +20,4 @@ Test 2: What survives the failure?
 
 So Maya uses our App to create the link. The link and shortened link stays in the mobile app memory but before it saves it to the database, the app crashes. but if we design the system so that the shortened link is only given to Maya when the data gets stored in the database and the database commits the change. 
 
-Durability:
+**Durability:** Will a confirmed save survive the failure we care about ?
