@@ -6,9 +6,10 @@ In our brief so far, we have written, what the system does but not **'how well i
 
 example - some one says it is fast and others says it is slow -&gt; what **fast** means.
 
-- it should be **fast:** Which clock?
+- it should be **fast:** 
 
-  Averages vs percentiles (with right answers) as wrong answers can speed up the process and will defy the purpose of the service and make the status invisible.
+  Averages vs percentiles (with right answers) as wrong answers can speed up the process and will defy the purpose of the service and make the status invisible. Which clock? --&gt; with 10,000 opens a second at least 9
+
 - it should **work all day:** How busy is it?
 - it should **never lose a link**
 
