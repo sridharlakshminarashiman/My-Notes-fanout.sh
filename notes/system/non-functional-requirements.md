@@ -23,7 +23,7 @@ Now we have three sentences, how do we **check** them?
 
 1. fast: send 10,000 gets a second to the test copy of the service, and count the good ones.
 2. never lose a link: for a lost disk, break a test copy on purpose, brings the links back and count them
-3. all day: 
+3. all day: is different; no test today can tell you what would happen in the next 30 days. So we keep counting.
 
 
 
