@@ -9,3 +9,7 @@ example - some one says it is fast and others says it is slow -&gt; what **fast*
 - it should be **fast** 
 - it should **work all day**
 - it should **never lose a link**
+
+Which clock?
+
+Averages vs percentiles (with right answers.
