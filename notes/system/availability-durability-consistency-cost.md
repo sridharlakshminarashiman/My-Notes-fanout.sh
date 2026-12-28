@@ -10,4 +10,8 @@ Us (engineers): Maya gave us the long link, we gave the short link and saved the
 
 **What makes a link reliable?**
 
+Test 1: Can I open the link now?
+
+Let's say the database broke, so the link click won't lead you to the website you desire for. 
+
 Availability: means, you can do what you came to do , when you need to.
