@@ -10,7 +10,7 @@ example - some one says it is fast and others says it is slow -&gt; what **fast*
 
   Averages vs percentiles (with right answers) as wrong answers can speed up the process and will defy the purpose of the service and make the status invisible. Which clock? How busy is it? --&gt; **with 10,000 (how busy) opens a second at least 95 in 100 (how many) get the right answer (the right answer) within 1 second (how long) measured at our server (which clock).**
 
-- it should **work all day:** should it work 100 percent of the time? - Every step closer to it, costs more.
+- it should **work all day:** should it work 100 percent of the time? - Every step closer to it, costs more. ---&gt; We can't measure in terms of time, because 99.9% time success in terms of time 
 - it should **never lose a link**
 
 
