@@ -12,6 +12,4 @@ Us (engineers): Maya gave us the long link, we gave the short link and saved the
 
 3 tests
 
-
-
-&nbsp;
+Availability: means, you can do what you came to do , when you need to.
