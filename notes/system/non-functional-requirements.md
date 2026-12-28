@@ -1,0 +1,7 @@
+# Non-functional requirements
+
+<sub>System Design In Depth · <a href="https://fanout.sh/system/archive/non-functional-requirements">Open the lesson</a></sub>
+
+In our brief so far, we have written, what the system does but not **'how well it does it?'**
+
+example - some one says
