@@ -16,10 +16,10 @@ example - some one says it is fast and others says it is slow -&gt; what **fast*
   - if our server is down, the link that doesn't open now will open later, but if the link is lost, it can't remember what is stored.
   - Recovery Point Objective (RPO): how much you may lose. Example - 10 min of new links gone.
   - Recovery Time Objective (RTO): how long it may take. Example - 30 mins when nothing worked.
-  - When **one disk** breaks, **no link** is lost, back within **5 minutes**
+  - When **one disk** breaks, **no link** is lost, back within **5 minutes.**
+
+Now we have three sentences, how do we **check** them?
 
 
-
-&nbsp;
 
 &nbsp;
