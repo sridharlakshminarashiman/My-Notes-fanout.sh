@@ -6,4 +6,6 @@ In the link shortener example -
 
 before printing the link on the posters, Maya opens the link via my phone. The link says -&gt; Unknown code, while my web browser while setting up said - the link is ready. What happened? 
 
-Us (engineers): Maya gave us the long link, we gave the short link
+Us (engineers): Maya gave us the long link, we gave the short link and saved the link in two places (Main DB + Safe DB).
+
+**What makes a link reliable?**
