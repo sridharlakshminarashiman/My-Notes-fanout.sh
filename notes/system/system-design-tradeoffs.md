@@ -56,29 +56,13 @@ For your next design choice, name the alternative and trace one failure. If the 
 
 
 
-Q01
-
-easy
-
-What does ADR stand for in software architecture, and what information does an ADR contain?
+**Q01. What does ADR stand for in software architecture, and what information does an ADR contain?**
 
 An architecture decision record is a short note per decision: the context and forces, the decision, its status, and the consequences, including the bad ones. It matches the lesson's advice to keep the rejected alternative, the accepted cost (for example an agreed staleness window) and the evidence that would reopen the choice.
 
 A strong answer stresses that the consequences section is where the trade-off becomes reviewable.
 
-Sources
-
-[meetassist.io](http://meetassist.io)
-
-[cognitect.com](http://cognitect.com)
-
-Fanout
-
-Q02
-
-medium
-
-Walk me through a complex system design you led and the key trade-offs you made.
+**Q02. Walk me through a complex system design you led and the key trade-offs you made.**
 
 Use the lesson's form for each trade-off: the benefit, the cost and the requirement that made the choice reasonable, plus where the cost actually showed up (freshness, retries, duplicate work, on-call load). Name the alternative you rejected and the evidence that would have changed the decision. 'It added complexity' is weak; say which retry, migration, stale result or page created it.
 
