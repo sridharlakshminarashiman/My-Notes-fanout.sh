@@ -12,6 +12,10 @@ Us (engineers): Maya gave us the long link, we gave the short link and saved the
 
 Test 1: Can I open the link now?
 
-Let's say the database broke, so the link click won't lead you to the website you desire for. 
+Let's say the database broke, so the link click won't lead you to the website you desire for. But after sometime it would. But what if the chart broke, we can still get the desired website.
 
-Availability: means, you can do what you came to do , when you need to.
+**Availability:** means, you can do what you came to do , when you need to.
+
+
+
+&nbsp;
