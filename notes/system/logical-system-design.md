@@ -6,5 +6,6 @@
 - **Three questions get you to Logical System Design:** 
 
 1. What happens, **step by step**?
-2. What would **make a step change**? (What would happen if there is a new page design, or if we want to have longer links, or we want refuse more scam links? or we want to store the data in a different database, **which steps are affected?**)
-3.
+2. What would **make a step change**? (What would happen if there is a new page design, or if we want to have longer links, or we want refuse more scam links? or we want to store the data in a different database, **which steps are affected?**). Based on these questions, we can create BOX - page
+3. 
+4.
