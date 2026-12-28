@@ -16,4 +16,6 @@ Let's say the database broke, so the link click won't lead you to the website yo
 
 **Availability:** means, you can do what you came to do , when you need to.
 
-Test 2: What survives the failure?
+Test 2: What survives the failure? 
+
+So Maya uses our App to create the link. The link and shortened link stays in the mobile app memory but before it saves it to the database, the app crashes. but if we
