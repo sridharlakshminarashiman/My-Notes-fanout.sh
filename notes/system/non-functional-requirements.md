@@ -4,4 +4,8 @@
 
 In our brief so far, we have written, what the system does but not **'how well it does it?'**
 
-example - some one says
+example - some one says it is fast and others says it is slow -&gt; what **fast** means.
+
+- it should be **fast** 
+- it should **work all day**
+- it
