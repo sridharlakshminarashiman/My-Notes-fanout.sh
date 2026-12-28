@@ -8,6 +8,7 @@ example - some one says it is fast and others says it is slow -&gt; what **fast*
 
 - it should be **fast:** 
   - Averages vs percentiles (with right answers) as wrong answers can speed up the process and will defy the purpose of the service and make the status invisible. Which clock? How busy is it? --&gt; **with 10,000 (how busy) opens a second at least 95 in 100 (how many) get the right answer (the right answer) within 1 second (how long) measured at our server (which clock).**
+  - Another example - 
 
 - it should **work all day:** 
   - should it work 100 percent of the time? - Every step closer to it, costs more. ---&gt; We can't measure in terms of time, because 99.9% time success in terms of time would mean 0.1% in day and night similar; but in days we'll have larger traffic and we would lose more customers. Hence we go for 'opens' (not time based metric): **it should work all day, in every 30 days, at least 999 in 1000 to get the right answer.**
