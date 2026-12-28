@@ -21,7 +21,8 @@ example - some one says it is fast and others says it is slow -&gt; what **fast*
 
 Now we have three sentences, how do we **check** them?
 
-1. fast: send 10,000 gets a second, a test cop
+1. fast: send 10,000 gets a second to the test copy of the service, and count the good ones.
+2. never lose a link: 
 
 
 
