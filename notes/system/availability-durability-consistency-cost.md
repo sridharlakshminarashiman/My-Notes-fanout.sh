@@ -16,4 +16,4 @@ Let's say the database broke, so the link click won't lead you to the website yo
 
 **Availability:** means, you can do what you came to do , when you need to.
 
-Test 2:
+Test 2: What survives the failure?
